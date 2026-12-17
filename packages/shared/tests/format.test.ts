@@ -7,6 +7,7 @@ describe('formatDuration', () => {
     expect(formatDuration(1694)).toBe('28:14')
     expect(formatDuration(3605)).toBe('60:05')
     expect(formatDuration(59)).toBe('0:59')
+    expect(formatDuration(0)).toBe('0:00')
   })
 })
 
